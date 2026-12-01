@@ -13,3 +13,7 @@ sources:
         description: พนักงาน
       - name: shippers
         description: ผู้ขนส่ง
+      - name: products
+        description: สินค้า
+      - name: orders
+        description: คำสั่งซื้อ
