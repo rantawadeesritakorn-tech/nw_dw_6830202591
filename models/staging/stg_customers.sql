@@ -1,4 +1,4 @@
-select
+select distinct
     id as customer_id,
     company,
     last_name,
