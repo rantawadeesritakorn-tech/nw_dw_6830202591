@@ -1,4 +1,4 @@
-select
+select distinct
     id as customer_id,
     company,
     last_name,
@@ -17,4 +17,4 @@ select
     web_page,
     notes,
     attachments
-from {{ source('raw', 'customers') }}
+from {{ source('raw', 'customer') }}

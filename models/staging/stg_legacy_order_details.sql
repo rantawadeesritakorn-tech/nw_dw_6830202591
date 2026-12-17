@@ -5,7 +5,7 @@ select
     product_id,
     quantity,
     unit_price,
-    discount,
+    cast(discount as double) as discount,
     cast(date_allocated as date) as date_allocated,
     status_id,
     purchase_order_id,
